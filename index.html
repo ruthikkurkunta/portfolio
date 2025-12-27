@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <title>Ruthik Kurkunta | Java Full Stack Developer</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Icons (for social/media icons) -->
+ 
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
   <style>
-    /* ========== RESET ========== */
+    /* reset */
     *, *::before, *::after {
       margin: 0;
       padding: 0;
@@ -38,7 +38,7 @@
       overflow-x: hidden;
     }
 
-    /* ========== GLOBAL LAYOUT ========== */
+    /* global layout */
     .noise {
       pointer-events: none;
       position: fixed;
@@ -85,7 +85,7 @@
       padding: 1.25rem 1.25rem 3rem;
     }
 
-    /* ========== NAVBAR ========== */
+    /* navbar */
     .nav {
       position: sticky;
       top: 0;
@@ -217,11 +217,7 @@
         display: none;
       }
     }
-
-    
-
-
-    /* ========== HERO ========== */
+    /* hero */
     .hero {
       display: grid;
       grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.3fr);
@@ -625,7 +621,7 @@
       to { transform: translate(0, 50%); }
     }
 
-    /* ========== SECTION STYLES ========== */
+    /* section styles */
     section {
       padding: 2.7rem 0 0;
     }
@@ -668,7 +664,7 @@
       transform: translateY(0);
     }
 
-    /* ========== ABOUT SECTION ========== */
+    /* about section */
     .about-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.1fr);
@@ -730,7 +726,7 @@
       color: #a5b4fc;
     }
 
-    /* ========== SKILLS SECTION ========== */
+    /* skills section */
     .skills-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.1fr);
@@ -812,7 +808,7 @@
       font-size: 0.75rem;
     }
 
-    /* ========== PROJECTS SECTION ========== */
+    /* projects section */
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -1155,24 +1151,9 @@
         development practices.
         </p>
 
-        <!-- <div class="hero-actions">
-         <a
-  href="assets/resume/ruthik.pdf"
-  download="Ruthik_Kurkurnta_Resume.pdf"
-  class="btn-primary"
->
-  <i class="ri-download-2-line"></i>
-  Download Resume
-</a>
+  <div class="hero-actions">
 
-          <a href="#projects" class="btn-ghost">
-            <i class="ri-layout-masonry-line"></i>
-            View My Projects
-          </a>
-        </div> -->
-        <div class="hero-actions">
-
-  <!-- 👁 View Resume -->
+  <!--  View Resume -->
   <a
     href="assets/resume/ruthik.pdf"
     target="_blank"
@@ -1182,7 +1163,7 @@
     View Resume
   </a>
 
-  <!-- ⬇ Download Resume -->
+  <!--  Download Resume -->
   <a
     href="assets/resume/ruthik.pdf"
     download="Ruthik_Kurkurnta_Resume.pdf"
@@ -1192,7 +1173,7 @@
     Download Resume
   </a>
 
-  <!-- 📂 View Projects (UNCHANGED) -->
+  <!--  View Projects  -->
   <a href="#projects" class="btn-ghost">
     <i class="ri-layout-masonry-line"></i>
     View My Projects
@@ -1262,11 +1243,7 @@
 
             <div class="dev-bottom-row">
               <span class="dev-badge">Available for full-time roles</span>
-              <!-- <div class="dev-socials">
-                <a href="#" title="GitHub"><i class="ri-github-line"></i></a>
-                <a href="http://linkedin.com/in/kurkuntaruthik" title="LinkedIn"><i class="ri-linkedin-box-line"></i></a>
-                <a href="#" title="Email"><i class="ri-mail-line"></i></a>
-              </div> -->
+              
             </div>
           </div>
 
@@ -1636,12 +1613,12 @@
 
   </div>
 
-  <!-- SIMPLE JS FOR SCROLL + ANIMATIONS -->
+  <!--  JS FOR ANIMATIONS -->
   <script>
     // Dynamic year
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Smooth active link highlight
+    
     const sections = document.querySelectorAll("section[id]");
     const navLinks = document.querySelectorAll(".nav-links a");
     window.addEventListener("scroll", () => {
@@ -1692,8 +1669,7 @@
     });
 
     if (response.ok) {
-      form.reset();              // 🔥 clears all fields
-      status.style.display = "block"; // show success text
+      form.reset();              
       setTimeout(() => {
         status.style.display = "none";
       }, 4000);
